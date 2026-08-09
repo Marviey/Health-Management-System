@@ -1,0 +1,7 @@
+export { default as OverviewSection } from "./OverviewSection"
+export { default as AppointmentsSection } from "./AppointmentsSection"
+export { default as LaboratorySection } from "./LaboratorySection"
+export { default as InventorySection } from "./InventorySection"
+export { default as EMRSection } from "./EMRSection"
+export { default as ReferralsSection } from "./ReferralsSection"
+export { default as PlaceholderSection } from "./PlaceholderSection"

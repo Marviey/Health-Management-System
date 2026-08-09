@@ -1,0 +1,31 @@
+import {
+  Navbar,
+  Hero,
+  About,
+  Features,
+  HowItWorks,
+  Statistics,
+  Testimonials,
+  FAQ,
+  Contact,
+  CTA,
+  Footer,
+} from "../components/landing"
+
+export default function LandingPage({ navigate, darkMode, setDarkMode }) {
+  return (
+    <div className="min-h-screen bg-background text-foreground overflow-x-hidden">
+      <Navbar darkMode={darkMode} setDarkMode={setDarkMode} navigate={navigate} />
+      <Hero navigate={navigate} />
+      <About />
+      <Features />
+      <HowItWorks />
+      <Statistics />
+      <Testimonials />
+      <FAQ />
+      <Contact />
+      <CTA navigate={navigate} />
+      <Footer />
+    </div>
+  )
+}
